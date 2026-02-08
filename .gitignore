@@ -1,0 +1,30 @@
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Virtual environment
+# Options for virtual environments are many. The following two lines
+# cover the most common cases: venv and .venv.
+venv/
+.venv/
+# If you use a different name, add it here, e.g.:
+# my_env/
+
+# IDE specific files
+.idea/  # For PyCharm
+.vscode/ # For VS Code
+*.swp   # For Vim
+
+# Editor-specific files/folders
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Secret/sensitive files
+# Always ignore files containing credentials or sensitive data
+# e.g. a file named `.env`
+.env
