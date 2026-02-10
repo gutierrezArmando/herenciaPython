@@ -129,6 +129,29 @@ class Rectangulo:
         stroke_weight(grosor)
         fill(*colorRelleno)
         rect(origenX, origenY, base, altura)
+    
+    def dibujar(self,x, y):
+        #define grosor de borde
+        grosor = self.borde.grosor
+        #define color de borde
+        colorBorde=self.borde.color
+        #define color de relleno
+        colorRelleno = self.color
+        #define origen en x
+        origenX = self.posicion.coordX
+        #define origen en y
+        origenY = self.posicion.coordY
+        #define pixeles de la base
+        base = self.dimension.base
+        #define pixeles de la altura
+        altura = self.dimension.altura
+        
+        stroke(*colorBorde)
+        stroke_weight(grosor)
+        fill(*colorRelleno)
+        rect(x, y, base, altura)
+    
+        
 #Fin de clase Rectangulo    
 
 #Clase Elipse
@@ -191,5 +214,26 @@ class Elipse:
         stroke_weight(grosor)
         fill(*colorRelleno)
         ellipse(origenX, origenY, base, altura)
+    
+    def dibujar(self,x, y):
+        #define grosor de borde
+        grosor = self.borde.grosor
+        #define color de borde
+        colorBorde=self.borde.color
+        #define color de relleno
+        colorRelleno = self.color
+        #define origen en x
+        origenX = self.posicion.coordX
+        #define origen en y
+        origenY = self.posicion.coordY
+        #define pixeles de la base
+        base = self.dimension.base
+        #define pixeles de la altura
+        altura = self.dimension.altura
+        
+        stroke(*colorBorde)
+        stroke_weight(grosor)
+        fill(*colorRelleno)
+        ellipse(x, y, base, altura)
 #Fin de la clase Elipse
 #Fin de clases objetos
